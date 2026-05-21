@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Handwritten Word Guess</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+  <div class="app-bg">
+    <div class="card">
+      <h1>Handwritten Word Guess</h1>
+
+      <div class="board-wrapper">
+        <canvas id="slate" width="500" height="180"></canvas>
+
+        <button class="btn clear" onclick="clearCanvas()">Clear</button>
+        <button class="btn predict" onclick="sendToAPI()">Predict</button>
+      </div>
+
+      <div id="status" class="status"></div>
+      <div id="results" class="results"></div>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
